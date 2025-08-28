@@ -1,8 +1,8 @@
-package seunomeaqui.modeloprojetofinal.users.services.UserMapper;
+package cleyton.modeloprojetofinal.users.services.UserMapper;
 
-import seunomeaqui.modeloprojetofinal.users.dto.UserCreateDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserResponseDTO;
-import seunomeaqui.modeloprojetofinal.users.entities.User;
+import cleyton.modeloprojetofinal.users.dto.UserCreateDTO;
+import cleyton.modeloprojetofinal.users.dto.UserResponseDTO;
+import cleyton.modeloprojetofinal.users.entities.User;
 
 public class UserMapper {
 

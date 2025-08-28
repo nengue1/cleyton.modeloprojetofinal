@@ -1,16 +1,16 @@
-package seunomeaqui.modeloprojetofinal.users.controller;
+package cleyton.modeloprojetofinal.users.controller;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import seunomeaqui.modeloprojetofinal.users.dto.UserCreateDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserResponseDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserUpdateEmailDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserUpdateNameDTO;
-import seunomeaqui.modeloprojetofinal.users.services.UserCreateService;
-import seunomeaqui.modeloprojetofinal.users.services.UserDeleteService;
-import seunomeaqui.modeloprojetofinal.users.services.UserQueryService;
-import seunomeaqui.modeloprojetofinal.users.services.UserUpdateService;
+import cleyton.modeloprojetofinal.users.dto.UserCreateDTO;
+import cleyton.modeloprojetofinal.users.dto.UserResponseDTO;
+import cleyton.modeloprojetofinal.users.dto.UserUpdateEmailDTO;
+import cleyton.modeloprojetofinal.users.dto.UserUpdateNameDTO;
+import cleyton.modeloprojetofinal.users.services.UserCreateService;
+import cleyton.modeloprojetofinal.users.services.UserDeleteService;
+import cleyton.modeloprojetofinal.users.services.UserQueryService;
+import cleyton.modeloprojetofinal.users.services.UserUpdateService;
 
 import java.util.List;
 
